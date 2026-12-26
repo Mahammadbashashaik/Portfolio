@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#090a0f" />
+  <meta
+    name="description"
+    content="Mahammad Basha Shaik — Java Full Stack Developer skilled in Core Java, Spring Boot, REST APIs, SQL, HTML5, CSS3, and JavaScript."
+  />
+  <meta property="og:title" content="Mahammad Basha Shaik — Java Full Stack Developer" />
+  <meta
+    property="og:description"
+    content="Portfolio showcasing projects, skills, education, and resume of Mahammad Basha Shaik."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+
+  <!-- Google Fonts (fixing missing font imports from Emergent export) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./css/style.css" />
+  <title>Mahammad Basha Shaik — Java Full Stack Developer</title>
+</head>
+<body>
+  <div class="portfolio" id="top">
+    <!-- Subtle scroll progress bar -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <!-- Subtle film grain texture -->
+    <div class="grain" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <header class="nav-shell" id="navbar">
+      <a class="logo" href="#top" aria-label="Mahammad Basha Shaik home">
+        <span class="logo-mark" aria-hidden="true">M</span>
+        <span class="logo-text">Mahammad<br />Basha Shaik</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#work" data-nav="work">Work <span>01</span></a>
+        <a href="#about" data-nav="about">About <span>02</span></a>
+        <a href="#education" data-nav="education">Path <span>03</span></a>
+        <a href="#contact" data-nav="contact">Contact <span>04</span></a>
+      </nav>
+
+      <button
+        class="menu-button"
+        id="menuToggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+      </button>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero section-pad" aria-label="Introduction">
+        <div class="hero-ambient" aria-hidden="true"></div>
+
+        <div class="hero-copy">
+          <p class="eyebrow reveal">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Available for entry-level opportunities
+          </p>
+
+          <h1 class="hero-title">
+            <span class="mask-line">
+              <span class="mask-inner" style="--delay: 0.1s">Mahammad</span>
+            </span>
+            <span class="mask-line accent-line">
+              <span class="mask-inner" style="--delay: 0.24s">
+                Basha Shaik<span class="hero-dash" aria-hidden="true">—</span>
+              </span>
+            </span>
+          </h1>
+
+          <p class="hero-intro reveal" style="--delay: 0.4s">
+            Java Full Stack Developer <span class="slash" aria-hidden="true">/</span>
+            building thoughtful interfaces and dependable software powered by
+            <strong>Core Java</strong>, <strong>Spring Boot</strong>, and <strong>REST APIs</strong>.
+          </p>
+
+          <div class="hero-actions reveal" style="--delay: 0.55s">
+            <a class="button button-primary" href="#work">
+              Explore my work
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M7 17L17 7M7 7h10v10" />
+              </svg>
+            </a>
+            <a
+              class="text-link"
+              href="./assets/Mahammad_Basha_Shaik_Resume.pdf"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="12" y1="18" x2="12" y2="12" />
+                <polyline points="9 15 12 18 15 15" />
+              </svg>
+              Download Resume
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual" id="heroVisual">
+          <div class="photo-orbit orbit-one" aria-hidden="true"></div>
+          <div class="photo-orbit orbit-two" aria-hidden="true"></div>
+
+          <figure class="photo-frame">
+            <img
+              src="./assets/images/profile.jpg"
+              alt="Mahammad Basha Shaik looking upward beneath a sunlit waterfall spray"
+              loading="eager"
+              decoding="async"
+            />
+            <figcaption class="photo-caption">
+              01 / 01<br />
+              <span>Personal archive</span>
+            </figcaption>
+          </figure>
+
+          <!-- Updated aspirational quote card (replacing old "Currently learning" card) -->
+          <div class="status-card" aria-label="Personal motto">
+            <span class="pulse-dot status-dot" aria-hidden="true"></span>
+            <div>
+              <small>Mindset</small>
+              <strong>&ldquo;Aspiring developer, ready for new upcoming challenges.&rdquo;</strong>
+            </div>
+          </div>
+
+          <div class="hero-coordinate" aria-hidden="true">
+            14&deg;28&prime;N<br />78&deg;49&prime;E
+          </div>
+        </div>
+
+        <a class="scroll-cue" href="#work" aria-label="Scroll to selected work">
+          <span>Scroll to discover</span>
+          <i></i>
+        </a>
+      </section>
+
+      <!-- Skills Marquee -->
+      <div class="marquee" aria-label="Core engineering themes">
+        <div class="marquee-track">
+          <span>JAVA <b>&#10035;</b> SPRING BOOT <b>&#10035;</b> REST APIs <b>&#10035;</b> FULL STACK <b>&#10035;</b> CLEAN SYSTEMS <b>&#10035;</b> HUMAN INTERFACES <b>&#10035;</b></span>
+          <span aria-hidden="true">JAVA <b>&#10035;</b> SPRING BOOT <b>&#10035;</b> REST APIs <b>&#10035;</b> FULL STACK <b>&#10035;</b> CLEAN SYSTEMS <b>&#10035;</b> HUMAN INTERFACES <b>&#10035;</b></span>
+        </div>
+      </div>
+
+      <!-- Selected Work Section -->
+      <section class="section-pad work-section" id="work">
+        <div class="section-heading reveal">
+          <div>
+            <span class="section-index">01 / Selected work</span>
+            <h2>Projects with<br /><em>purpose.</em></h2>
+          </div>
+          <p>Focused builds where clean backend logic meets a responsive, considered user experience.</p>
+        </div>
+
+        <div class="project-grid">
+          <!-- Project 01 -->
+          <article
+            class="project-card project-card-dark tilt-card reveal"
+            data-project="student-records"
+            tabindex="0"
+            role="button"
+            aria-label="Open details for Student Record Management System"
+          >
+            <div class="card-top">
+              <span class="project-number">01</span>
+              <span class="card-arrow" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M7 17L17 7M7 7h10v10" />
+                </svg>
+              </span>
+            </div>
+
+            <div class="terminal-art" aria-hidden="true">
+              <div class="terminal-header">
+                <span></span><span></span><span></span>
+                <small>StudentRecord.java</small>
+              </div>
+              <code>
+                <i>public class</i> StudentRecord {<br />
+                &nbsp;&nbsp;ArrayList&lt;Student&gt; records;<br />
+                &nbsp;&nbsp;<b>add()</b> &middot; <b>search()</b> &middot; <b>update()</b><br />
+                &nbsp;&nbsp;<b>delete()</b> &middot; <b>displayAll()</b><br />
+                }
+              </code>
+            </div>
+
+            <div class="project-info">
+              <p class="project-type">Core Java &middot; OOP &middot; Collections</p>
+              <h3>Student Record<br />Management System</h3>
+              <p>Menu-driven CRUD console application with robust exception handling and structured data storage.</p>
+              <span class="project-cta">Inspect details &rarr;</span>
+            </div>
+          </article>
+
+          <!-- Project 02 -->
+          <article
+            class="project-card project-card-warm tilt-card reveal"
+            style="--delay: 0.12s"
+            data-project="portfolio-site"
+            tabindex="0"
+            role="button"
+            aria-label="Open details for Student Portfolio Website"
+          >
+            <div class="card-top">
+              <span class="project-number">02</span>
+              <span class="card-arrow" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M7 17L17 7M7 7h10v10" />
+                </svg>
+              </span>
+            </div>
+
+            <div class="browser-art" aria-hidden="true">
+              <div class="browser-bar">
+                <i></i><i></i><i></i>
+                <span>basha-portfolio</span>
+              </div>
+              <div class="browser-content">
+                <small>hello, i&rsquo;m</small>
+                <strong>Mahammad<br /><em>Basha Shaik</em></strong>
+                <div class="browser-line"></div>
+              </div>
+            </div>
+
+            <div class="project-info">
+              <p class="project-type">HTML5 &middot; CSS3 &middot; JavaScript</p>
+              <h3>Student Portfolio<br />Website</h3>
+              <p>Responsive personal website crafted to showcase skills, education, certifications, and projects cleanly.</p>
+              <span class="project-cta">Inspect details &rarr;</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- About & Skills Section -->
+      <section class="section-pad about-section" id="about">
+        <div class="about-intro reveal">
+          <span class="section-index">02 / About</span>
+          <h2>Built on fundamentals.<br /><em>Curious by nature.</em></h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-copy reveal">
+            <p class="large-copy">
+              I&rsquo;m a final-year Computer Science student at
+              <strong>Chaitanya Bharathi Institute of Technology</strong>,
+              turning solid engineering fundamentals into useful, expressive digital experiences.
+            </p>
+            <p>
+              My focus is Java full-stack development &mdash; from object-oriented design,
+              data structures, Spring Boot, and REST APIs to responsive frontend interfaces.
+              I value clean code, thoughtful user experiences, and solving real-world problems step by step.
+            </p>
+            <div class="about-actions">
+              <a class="button button-outline" href="mailto:mahammadbashashaik143@gmail.com">
+                Let&rsquo;s connect
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </a>
+              <a
+                class="text-link"
+                href="https://www.linkedin.com/in/mahammad-basha-shaik-9276b632"
+                target="_blank"
+                rel="noreferrer"
+              >
+                LinkedIn profile &nearr;
+              </a>
+            </div>
+          </div>
+
+          <div class="facts-panel reveal" style="--delay: 0.1s">
+            <div class="fact">
+              <span>Based in</span>
+              <strong>Proddatur,<br />Andhra Pradesh</strong>
+            </div>
+            <div class="fact">
+              <span>Education</span>
+              <strong>B.Tech CSE<br />2023 &mdash; 2027</strong>
+            </div>
+            <div class="fact">
+              <span>Core Stack</span>
+              <strong class="blue-text">Java &middot; Spring Boot &middot; SQL</strong>
+            </div>
+            <div class="fact">
+              <span>Languages</span>
+              <strong>English &middot; Hindi &middot; Telugu</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Categorized & Filterable Skills -->
+        <div class="skills-wrap reveal">
+          <div class="skills-header">
+            <div class="skills-label">Tools &amp; technologies</div>
+            <div class="skill-filters" role="tablist" aria-label="Filter skills by category">
+              <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+              <button class="filter-btn" type="button" data-filter="languages" role="tab" aria-selected="false">Languages</button>
+              <button class="filter-btn" type="button" data-filter="backend" role="tab" aria-selected="false">Java &amp; Backend</button>
+              <button class="filter-btn" type="button" data-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+              <button class="filter-btn" type="button" data-filter="tools" role="tab" aria-selected="false">DB &amp; Tools</button>
+            </div>
+          </div>
+          <div class="skills-cloud" id="skillsCloud"></div>
+        </div>
+
+        <!-- Core Strengths -->
+        <div class="strengths-grid reveal">
+          <div class="strength-card">
+            <span class="strength-num">01</span>
+            <h3>Problem Solving</h3>
+            <p>Breaking complex requirements into clean, modular Java logic and practical CRUD workflows.</p>
+          </div>
+          <div class="strength-card">
+            <span class="strength-num">02</span>
+            <h3>Logical Thinking</h3>
+            <p>Applying OOP principles, classes, and Collections to build maintainable software structure.</p>
+          </div>
+          <div class="strength-card">
+            <span class="strength-num">03</span>
+            <h3>Debugging &amp; Reliability</h3>
+            <p>Using disciplined exception handling to guard edge cases and keep applications dependable.</p>
+          </div>
+          <div class="strength-card">
+            <span class="strength-num">04</span>
+            <h3>Growth Mindset</h3>
+            <p>Always eager to learn, adapt quickly, and collaborate clearly on ambitious engineering challenges.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education & Certifications Section -->
+      <section class="section-pad education-section" id="education">
+        <div class="section-heading reveal">
+          <div>
+            <span class="section-index">03 / The path</span>
+            <h2>Learning in<br /><em>progress.</em></h2>
+          </div>
+          <p>Every chapter adds another layer to the way I think, build, and solve.</p>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-item active">
+            <span class="timeline-year">2023 &mdash; 2027</span>
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div>
+              <h3>Chaitanya Bharathi Institute of Technology</h3>
+              <p>B.Tech in Computer Science and Engineering (Expected) &middot; CGPA 7.62 / 10</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-year">2023</span>
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div>
+              <h3>Deepthi Junior College, Proddatur</h3>
+              <p>Intermediate &middot; 81.5%</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-year">2021</span>
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div>
+              <h3>Annie Besant Municipal High School, Proddatur</h3>
+              <p>Class 10 &middot; 97.5%</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cert-row reveal">
+          <span>Certifications</span>
+          <strong>
+            <span class="cert-dot" aria-hidden="true"></span>
+            Java Certification
+          </strong>
+          <strong>
+            <span class="cert-dot" aria-hidden="true"></span>
+            Front-End Developer Certification
+          </strong>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="contact-section" id="contact">
+        <div class="contact-glow" aria-hidden="true"></div>
+        <div class="section-pad contact-inner">
+          <div class="reveal">
+            <span class="section-index">04 / Contact</span>
+            <h2>Have a good<br /><em>idea?</em></h2>
+            <p class="contact-lead">
+              I&rsquo;m open to entry-level opportunities, thoughtful collaborations,
+              and conversations about building dependable software.
+            </p>
+
+            <div class="contact-links">
+              <div class="contact-email-row">
+                <a href="mailto:mahammadbashashaik143@gmail.com">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                  mahammadbashashaik143@gmail.com
+                </a>
+                <button class="copy-btn" id="copyEmailBtn" type="button" aria-label="Copy email address">
+                  Copy
+                </button>
+              </div>
+              <a href="tel:+918519846250">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+                +91 8519846250
+              </a>
+              <a
+                href="https://www.linkedin.com/in/mahammad-basha-shaik-9276b632"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect x="2" y="9" width="4" height="12" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+                LinkedIn &nearr;
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" style="--delay: 0.12s" novalidate>
+            <label>
+              Your name
+              <input type="text" name="name" id="contactName" placeholder="e.g. Priya Sharma" required />
+            </label>
+            <label>
+              Your email
+              <input type="email" name="email" id="contactEmail" placeholder="name@company.com" required />
+            </label>
+            <label>
+              Tell me a little about it
+              <textarea name="message" id="contactMessage" rows="3" placeholder="Opportunity, project, or a quick hello..." required></textarea>
+            </label>
+            <button class="button button-primary" type="submit">
+              Send enquiry
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M7 17L17 7M7 7h10v10" />
+              </svg>
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer section-pad">
+      <a class="logo" href="#top" aria-label="Back to top">
+        <span class="logo-mark" aria-hidden="true">M</span>
+        <span class="logo-text">Mahammad<br />Basha Shaik</span>
+      </a>
+
+      <div class="footer-meta">
+        <span>&copy; <span id="currentYear">2026</span> Mahammad Basha Shaik</span>
+        <span>Designed &amp; developed with intent</span>
+      </div>
+
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/in/mahammad-basha-shaik-9276b632" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+        </a>
+        <a href="mailto:mahammadbashashaik143@gmail.com" aria-label="Email">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+          </svg>
+        </a>
+        <a href="./assets/Mahammad_Basha_Shaik_Resume.pdf" target="_blank" rel="noreferrer" aria-label="Resume PDF">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <polyline points="14 2 14 8 20 8" />
+          </svg>
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Interactive Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close project details">&times;</button>
+      <span class="section-index" id="modalIndex">Project 01</span>
+      <h2 id="modalTitle">Project Title</h2>
+      <p class="modal-subtitle" id="modalStack"></p>
+      <p class="modal-desc" id="modalDesc"></p>
+      <ul class="modal-features" id="modalFeatures"></ul>
+      <div class="modal-actions">
+        <a class="button button-primary" id="modalContactBtn" href="#contact">
+          Ask about this project
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M7 17L17 7M7 7h10v10" />
+          </svg>
+        </a>
+        <a class="button button-outline" id="modalSecondaryBtn" href="./assets/Mahammad_Basha_Shaik_Resume.pdf" target="_blank" rel="noreferrer">
+          View Resume
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span class="toast-dot" aria-hidden="true"></span>
+    <div>
+      <strong id="toastTitle"></strong>
+      <p id="toastMessage"></p>
+    </div>
+  </div>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>

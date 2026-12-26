@@ -1,0 +1,17 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local archives (keep zip outside git history)
+*.zip
+
+# Node / temporary artifacts (if added later)
+node_modules/
+*.log
